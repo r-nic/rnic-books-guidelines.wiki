@@ -1,5 +1,5 @@
 こちらに検討したルールを記載していきましょう。
-未入力の項目についてはガイドラインを参考にしてください。
+未入力の項目については[RNIC Books Guideline](https://www.dropbox.com/s/4icim20yc406nkx/RNIC%20Books%20Guideline%200.8.pdf?dl=0)を参考にしてください。
 ここに記載したものは、のちにガイドライン本にフィードバックさせて頂きます。
 
 - Draft及び原稿作成
